@@ -2,28 +2,28 @@ Welcome to the CleanArchitectureWithDapper wiki!
 These are database scripts. Hope you enjoy it.
 
 ### Course table script:
-CREATE TABLE [dbo].[Course](
-	[Id] [int] IDENTITY(1,1) NOT NULL,
-	[Name] [nvarchar](50) NULL,
-	[Description] [nvarchar](50) NULL,
-	[StartDate] [datetime] NULL,
-	[EndDate] [datetime] NULL,
- CONSTRAINT [PK_Course] PRIMARY KEY CLUSTERED 
-(
-	[Id] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
-) ON [PRIMARY]
+`CREATE TABLE [dbo].[Course](`
+	`[Id] [int] IDENTITY(1,1) NOT NULL,`
+	`[Name] [nvarchar](50) NULL,`
+	`[Description] [nvarchar](50) NULL,`
+	`[StartDate] [datetime] NULL,`
+	`[EndDate] [datetime] NULL,`
+ `CONSTRAINT [PK_Course] PRIMARY KEY CLUSTERED `
+`(`
+	`[Id] ASC`
+`)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]`
+`) ON [PRIMARY]`
 
 ### Student table script:
-CREATE TABLE [dbo].[Student](
-	[Id] [int] IDENTITY(1,1) NOT NULL,
-	[FirstName] [nvarchar](50) NULL,
-	[LastName] [nvarchar](50) NULL,
- CONSTRAINT [PK_Student] PRIMARY KEY CLUSTERED 
-(
-	[Id] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
-) ON [PRIMARY]
+`CREATE TABLE [dbo].[Student](`
+	`[Id] [int] IDENTITY(1,1) NOT NULL,`
+	`[FirstName] [nvarchar](50) NULL,`
+	`[LastName] [nvarchar](50) NULL,`
+ `CONSTRAINT [PK_Student] PRIMARY KEY CLUSTERED `
+`(`
+	`[Id] ASC`
+`)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]`
+`) ON [PRIMARY]`
 
 ### RegisteredCourse table script:
 `CREATE TABLE [dbo].[RegisteredCourse](`
