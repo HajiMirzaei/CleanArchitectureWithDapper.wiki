@@ -26,22 +26,17 @@ CREATE TABLE [dbo].[Student](
 ) ON [PRIMARY]
 
 ### RegisteredCourse table script:
-CREATE TABLE [dbo].[RegisteredCourse](
-	[Id] [int] IDENTITY(1,1) NOT NULL,
-	[StudentId] [int] NOT NULL,
-	[CourseId] [int] NOT NULL,
- CONSTRAINT [PK_RegisteredCourse] PRIMARY KEY CLUSTERED 
-(
-	[Id] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
-) ON [PRIMARY]
+`CREATE TABLE [dbo].[RegisteredCourse](`
+	`[Id] [int] IDENTITY(1,1) NOT NULL,`
+	`[StudentId] [int] NOT NULL,`
+	`[CourseId] [int] NOT NULL,`
+ `CONSTRAINT [PK_RegisteredCourse] PRIMARY KEY CLUSTERED `
+`(`
+	`[Id] ASC`
+`)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]`
+`) ON [PRIMARY]`
 
 ### GetStudentWithRegisteredCourses stored procedure script:
-`-- =============================================`
-`-- Author:		HajiMirzaei`
-`-- Create date: 2020-03-06`
-`-- Description:	Get student and registered courses`
-`-- =============================================`
 `CREATE PROCEDURE [dbo].[GetStudentWithRegisteredCourses]`
 	`@StudentId	INT `
 `AS`
