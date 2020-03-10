@@ -37,18 +37,18 @@ CREATE TABLE [dbo].[RegisteredCourse](
 ) ON [PRIMARY]
 
 ### GetStudentWithRegisteredCourses stored procedure script:
--- =============================================
--- Author:		HajiMirzaei
--- Create date: 2020-03-06
--- Description:	Get student and registered courses
--- =============================================
-CREATE PROCEDURE [dbo].[GetStudentWithRegisteredCourses]
-	@StudentId	INT 
-AS
-BEGIN
-	SET NOCOUNT ON;
+`-- =============================================`
+`-- Author:		HajiMirzaei`
+`-- Create date: 2020-03-06`
+`-- Description:	Get student and registered courses`
+`-- =============================================`
+`CREATE PROCEDURE [dbo].[GetStudentWithRegisteredCourses]`
+	`@StudentId	INT `
+`AS`
+`BEGIN`
+	`SET NOCOUNT ON;`
 
-	SELECT * FROM dbo.Student WHERE Id = @StudentId
+	`SELECT * FROM dbo.Student WHERE Id = @StudentId`
 
-	SELECT * FROM dbo.RegisteredCourse WHERE StudentId = @StudentId
-END
+	`SELECT * FROM dbo.RegisteredCourse WHERE StudentId = @StudentId`
+`END`
